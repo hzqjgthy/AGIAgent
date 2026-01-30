@@ -1,0 +1,170 @@
+{
+  "plan.md": {
+    "file_path": "plan.md",
+    "last_modified": 1769398116.0846868,
+    "file_size": 3149,
+    "last_checked": 1769398116.389529
+  },
+  "backend/requirements.txt": {
+    "file_path": "backend/requirements.txt",
+    "last_modified": 1769398123.779123,
+    "file_size": 890,
+    "last_checked": 1769398125.403132
+  },
+  "backend/app/core/config.py": {
+    "file_path": "backend/app/core/config.py",
+    "last_modified": 1769398138.5029376,
+    "file_size": 1513,
+    "last_checked": 1769398140.417325
+  },
+  "backend/app/db/database.py": {
+    "file_path": "backend/app/db/database.py",
+    "last_modified": 1769398141.9470406,
+    "file_size": 519,
+    "last_checked": 1769398143.417689
+  },
+  "backend/app/models/models.py": {
+    "file_path": "backend/app/models/models.py",
+    "last_modified": 1769398156.066502,
+    "file_size": 6430,
+    "last_checked": 1769398158.4285839
+  },
+  "backend/app/services/rag/rag_service.py": {
+    "file_path": "backend/app/services/rag/rag_service.py",
+    "last_modified": 1769398178.3179586,
+    "file_size": 7908,
+    "last_checked": 1769398179.455086
+  },
+  "backend/app/services/graph/graphrag_service.py": {
+    "file_path": "backend/app/services/graph/graphrag_service.py",
+    "last_modified": 1769398227.8866122,
+    "file_size": 14810,
+    "last_checked": 1769398230.500923
+  },
+  "backend/app/services/llm/llm_service.py": {
+    "file_path": "backend/app/services/llm/llm_service.py",
+    "last_modified": 1769398284.9916308,
+    "file_size": 11284,
+    "last_checked": 1769398287.6085079
+  },
+  "backend/app/api/routes/chat.py": {
+    "file_path": "backend/app/api/routes/chat.py",
+    "last_modified": 1769398303.9883482,
+    "file_size": 6656,
+    "last_checked": 1769398305.5813508
+  },
+  "backend/app/main.py": {
+    "file_path": "backend/app/main.py",
+    "last_modified": 1769398631.19964,
+    "file_size": 2466,
+    "last_checked": 1769398632.922115
+  },
+  "backend/app/api/routes/knowledge_base.py": {
+    "file_path": "backend/app/api/routes/knowledge_base.py",
+    "last_modified": 1769398375.3411112,
+    "file_size": 9179,
+    "last_checked": 1769398377.6522272
+  },
+  "docker/docker-compose.yml": {
+    "file_path": "docker/docker-compose.yml",
+    "last_modified": 1769398439.9453688,
+    "file_size": 1978,
+    "last_checked": 1769398440.721162
+  },
+  "frontend/index.html": {
+    "file_path": "frontend/index.html",
+    "last_modified": 1769398570.249684,
+    "file_size": 18665,
+    "last_checked": 1769398572.854176
+  },
+  "backend/tests/test_rag.py": {
+    "file_path": "backend/tests/test_rag.py",
+    "last_modified": 1769398582.321837,
+    "file_size": 3305,
+    "last_checked": 1769398584.8690822
+  },
+  "backend/app/api/routes/__init__.py": {
+    "file_path": "backend/app/api/routes/__init__.py",
+    "last_modified": 1769398588.0987258,
+    "file_size": 110,
+    "last_checked": 1769398590.878171
+  },
+  "backend/app/api/routes/graph.py": {
+    "file_path": "backend/app/api/routes/graph.py",
+    "last_modified": 1769398599.5687218,
+    "file_size": 4330,
+    "last_checked": 1769398599.8873441
+  },
+  "start.sh": {
+    "file_path": "start.sh",
+    "last_modified": 1769398797.9253092,
+    "file_size": 1871,
+    "last_checked": 1769398798.067771
+  },
+  "README.md": {
+    "file_path": "README.md",
+    "last_modified": 1769398864.0038311,
+    "file_size": 12297,
+    "last_checked": 1769398864.165208
+  },
+  "stop.sh": {
+    "file_path": "stop.sh",
+    "last_modified": 1769398869.1895423,
+    "file_size": 454,
+    "last_checked": 1769398870.170548
+  },
+  "docker/init-db.sql": {
+    "file_path": "docker/init-db.sql",
+    "last_modified": 1769398884.503534,
+    "file_size": 1082,
+    "last_checked": 1769398885.18609
+  },
+  "backend/app/celery_app.py": {
+    "file_path": "backend/app/celery_app.py",
+    "last_modified": 1769398904.738762,
+    "file_size": 805,
+    "last_checked": 1769398906.210582
+  },
+  "backend/app/tasks/document_tasks.py": {
+    "file_path": "backend/app/tasks/document_tasks.py",
+    "last_modified": 1769398915.6869593,
+    "file_size": 2196,
+    "last_checked": 1769398918.238349
+  },
+  "test.sh": {
+    "file_path": "test.sh",
+    "last_modified": 1769398944.8306847,
+    "file_size": 1198,
+    "last_checked": 1769398945.258579
+  },
+  "status.sh": {
+    "file_path": "status.sh",
+    "last_modified": 1769398963.9285712,
+    "file_size": 2376,
+    "last_checked": 1769398966.3216908
+  },
+  "DEPLOYMENT.md": {
+    "file_path": "DEPLOYMENT.md",
+    "last_modified": 1769399018.3254638,
+    "file_size": 9245,
+    "last_checked": 1769399020.3821461
+  },
+  "PROJECT_SUMMARY.md": {
+    "file_path": "PROJECT_SUMMARY.md",
+    "last_modified": 1769399181.201935,
+    "file_size": 14332,
+    "last_checked": 1769399182.562935
+  },
+  "QUICKSTART.md": {
+    "file_path": "QUICKSTART.md",
+    "last_modified": 1769399202.2219424,
+    "file_size": 3462,
+    "last_checked": 1769399203.5889988
+  },
+  "FINAL_ACCEPTANCE_REPORT.md": {
+    "file_path": "FINAL_ACCEPTANCE_REPORT.md",
+    "last_modified": 1769399426.7543197,
+    "file_size": 10232,
+    "last_checked": 1769399428.850255
+  }
+}

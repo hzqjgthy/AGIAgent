@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>数据分析报告</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; border-bottom: 3px solid #4CAF50; padding-bottom: 10px; }
+        h2 { color: #555; margin-top: 30px; }
+        .chart { margin: 20px 0; }
+        .bar-chart { display: flex; align-items: flex-end; height: 300px; gap: 5px; padding: 20px; background: #f9f9f9; border-radius: 5px; }
+        .bar { flex: 1; background: linear-gradient(to top, #4CAF50, #8BC34A); transition: all 0.3s; border-radius: 3px 3px 0 0; position: relative; }
+        .bar:hover { background: linear-gradient(to top, #45a049, #7cb342); }
+        .bar span { position: absolute; bottom: -25px; left: 50%; transform: translateX(-50%); font-size: 11px; color: #666; white-space: nowrap; }
+        .bar .value { position: absolute; top: -25px; left: 50%; transform: translateX(-50%); font-weight: bold; color: #333; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #ddd; }
+        th { background-color: #4CAF50; color: white; }
+        tr:hover { background-color: #f5f5f5; }
+        .stat-card { display: inline-block; margin: 10px; padding: 15px; background: #e8f5e9; border-radius: 5px; min-width: 150px; }
+        .stat-card h3 { margin: 0 0 10px 0; color: #2e7d32; font-size: 14px; }
+        .stat-card p { margin: 0; font-size: 24px; font-weight: bold; color: #1b5e20; }
+        .data-table { max-height: 400px; overflow-y: auto; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📊 数据分析报告</h1>
+        <h2>📈 数据概览</h2>
+        <div>
+            <div class="stat-card"><h3>总行数</h3><p>12</p></div>
+            <div class="stat-card"><h3>总列数</h3><p>5</p></div>
+            <div class="stat-card"><h3>数值列</h3><p>4</p></div>
+            <div class="stat-card"><h3>类别列</h3><p>1</p></div>
+        </div>
+        <h2>📊 销售额 - 柱状图</h2>
+        <div class="chart">
+            <div class="bar-chart">
+                <div class="bar" style="height: 59.859154929577464%;">
+                    <span class="value">85000.0</span>
+                    <span>0</span>
+                </div>
+                <div class="bar" style="height: 64.7887323943662%;">
+                    <span class="value">92000.0</span>
+                    <span>1</span>
+                </div>
+                <div class="bar" style="height: 54.929577464788736%;">
+                    <span class="value">78000.0</span>
+                    <span>2</span>
+                </div>
+                <div class="bar" style="height: 73.94366197183099%;">
+                    <span class="value">105000.0</span>
+                    <span>3</span>
+                </div>
+                <div class="bar" style="height: 78.87323943661971%;">
+                    <span class="value">112000.0</span>
+                    <span>4</span>
+                </div>
+                <div class="bar" style="height: 69.01408450704226%;">
+                    <span class="value">98000.0</span>
+                    <span>5</span>
+                </div>
+                <div class="bar" style="height: 88.02816901408451%;">
+                    <span class="value">125000.0</span>
+                    <span>6</span>
+                </div>
+                <div class="bar" style="height: 83.09859154929578%;">
+                    <span class="value">118000.0</span>
+                    <span>7</span>
+                </div>
+                <div class="bar" style="height: 71.83098591549296%;">
+                    <span class="value">102000.0</span>
+                    <span>8</span>
+                </div>
+                <div class="bar" style="height: 76.05633802816901%;">
+                    <span class="value">108000.0</span>
+                    <span>9</span>
+                </div>
+                <div class="bar" style="height: 95.07042253521126%;">
+                    <span class="value">135000.0</span>
+                    <span>10</span>
+                </div>
+                <div class="bar" style="height: 100.0%;">
+                    <span class="value">142000.0</span>
+                    <span>11</span>
+                </div>
+            </div>
+        </div>
+        <h2>📈 利润 vs 销售额 - 数据分布</h2>
+        <div class="chart">
+            <div class="bar-chart">
+                <div class="bar" style="height: 44.44444444444444%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">12000.0</span>
+                    <span>85000</span>
+                </div>
+                <div class="bar" style="height: 55.55555555555556%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">15000.0</span>
+                    <span>92000</span>
+                </div>
+                <div class="bar" style="height: 37.03703703703704%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">10000.0</span>
+                    <span>78000</span>
+                </div>
+                <div class="bar" style="height: 66.66666666666666%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">18000.0</span>
+                    <span>105000</span>
+                </div>
+                <div class="bar" style="height: 74.07407407407408%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">20000.0</span>
+                    <span>112000</span>
+                </div>
+                <div class="bar" style="height: 59.25925925925925%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">16000.0</span>
+                    <span>98000</span>
+                </div>
+                <div class="bar" style="height: 81.48148148148148%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">22000.0</span>
+                    <span>125000</span>
+                </div>
+                <div class="bar" style="height: 72.22222222222221%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">19500.0</span>
+                    <span>118000</span>
+                </div>
+                <div class="bar" style="height: 62.96296296296296%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">17000.0</span>
+                    <span>102000</span>
+                </div>
+                <div class="bar" style="height: 68.51851851851852%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">18500.0</span>
+                    <span>108000</span>
+                </div>
+                <div class="bar" style="height: 92.5925925925926%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">25000.0</span>
+                    <span>135000</span>
+                </div>
+                <div class="bar" style="height: 100.0%; background: linear-gradient(to top, #2196F3, #64B5F6);">
+                    <span class="value">27000.0</span>
+                    <span>142000</span>
+                </div>
+            </div>
+        </div>
+        <h2>📋 数据预览</h2>
+        <div class="data-table">
+            <table>
+                <thead><tr>
+                    <th>月份</th>
+                    <th>销售额</th>
+                    <th>利润</th>
+                    <th>新客户数</th>
+                    <th>客户满意度</th>
+                </tr></thead>
+                <tbody>
+                <tr>
+                    <td>1月</td>
+                    <td>85000</td>
+                    <td>12000</td>
+                    <td>45</td>
+                    <td>8.5</td>
+                </tr>
+                <tr>
+                    <td>2月</td>
+                    <td>92000</td>
+                    <td>15000</td>
+                    <td>52</td>
+                    <td>8.7</td>
+                </tr>
+                <tr>
+                    <td>3月</td>
+                    <td>78000</td>
+                    <td>10000</td>
+                    <td>38</td>
+                    <td>8.2</td>
+                </tr>
+                <tr>
+                    <td>4月</td>
+                    <td>105000</td>
+                    <td>18000</td>
+                    <td>65</td>
+                    <td>9.1</td>
+                </tr>
+                <tr>
+                    <td>5月</td>
+                    <td>112000</td>
+                    <td>20000</td>
+                    <td>71</td>
+                    <td>9.3</td>
+                </tr>
+                <tr>
+                    <td>6月</td>
+                    <td>98000</td>
+                    <td>16000</td>
+                    <td>58</td>
+                    <td>8.8</td>
+                </tr>
+                <tr>
+                    <td>7月</td>
+                    <td>125000</td>
+                    <td>22000</td>
+                    <td>82</td>
+                    <td>9.5</td>
+                </tr>
+                <tr>
+                    <td>8月</td>
+                    <td>118000</td>
+                    <td>19500</td>
+                    <td>76</td>
+                    <td>9.2</td>
+                </tr>
+                <tr>
+                    <td>9月</td>
+                    <td>102000</td>
+                    <td>17000</td>
+                    <td>63</td>
+                    <td>8.9</td>
+                </tr>
+                <tr>
+                    <td>10月</td>
+                    <td>108000</td>
+                    <td>18500</td>
+                    <td>68</td>
+                    <td>9.0</td>
+                </tr>
+                <tr>
+                    <td>11月</td>
+                    <td>135000</td>
+                    <td>25000</td>
+                    <td>95</td>
+                    <td>9.6</td>
+                </tr>
+                <tr>
+                    <td>12月</td>
+                    <td>142000</td>
+                    <td>27000</td>
+                    <td>105</td>
+                    <td>9.7</td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</body>
+</html>

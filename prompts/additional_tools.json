@@ -145,20 +145,6 @@
       "required": ["file_path"]
     }
   },
-  "compress_history": {
-    "description": "Compress conversation history using AI summarization to reduce context length. This tool performs the same compression logic as the automatic compression triggered when summary_history=True and history exceeds summary_trigger_length, but allows the model to actively request compression when needed. Older conversation rounds are summarized into a concise summary, while recent rounds are kept uncompressed for detailed context.",
-    "parameters": {
-      "type": "object",
-      "properties": {
-        "keep_recent_rounds": {
-          "type": "integer",
-          "description": "Number of recent conversation rounds to keep uncompressed (default: 2). Older rounds will be compressed into a summary.",
-          "default": 2
-        }
-      },
-      "required": []
-    }
-  },
   "tool_help": {
     "description": "Get detailed help information for a specific tool, including its parameters and usage examples.",
     "parameters": {

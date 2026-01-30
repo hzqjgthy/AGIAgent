@@ -1,0 +1,14 @@
+{
+  "agent_id": "manager",
+  "status": "completed",
+  "task_description": "帮我爬取清华大学招聘网的招聘信息，如果访问不到，就使用适配器或其他任何方式实现爬取，生成详细的文档",
+  "start_time": "2026-01-22T16:25:50.496078",
+  "completion_time": "2026-01-22T16:38:07.731567",
+  "output_directory": "output_thy_test_project07",
+  "working_directory": "output_thy_test_project07",
+  "model": "glm-4.7",
+  "max_loops": 100,
+  "current_loop": 2,
+  "error": null,
+  "last_loop_update": "2026-01-22T22:31:09.549597"
+}

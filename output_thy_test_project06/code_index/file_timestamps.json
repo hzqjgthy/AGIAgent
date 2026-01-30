@@ -1,0 +1,320 @@
+{
+  "plan.md": {
+    "file_path": "plan.md",
+    "last_modified": 1769063104.7740345,
+    "file_size": 5385,
+    "last_checked": 1769063105.126356
+  },
+  "smart-customer-service/docker/docker-compose.yml": {
+    "file_path": "smart-customer-service/docker/docker-compose.yml",
+    "last_modified": 1769063133.1998458,
+    "file_size": 5322,
+    "last_checked": 1769063135.160788
+  },
+  "smart-customer-service/backend/requirements.txt": {
+    "file_path": "smart-customer-service/backend/requirements.txt",
+    "last_modified": 1769064723.6762168,
+    "file_size": 839,
+    "last_checked": 1769064723.947446
+  },
+  "smart-customer-service/backend/app/core/config.py": {
+    "file_path": "smart-customer-service/backend/app/core/config.py",
+    "last_modified": 1769063185.3409457,
+    "file_size": 2225,
+    "last_checked": 1769063186.211435
+  },
+  "smart-customer-service/backend/app/models/__init__.py": {
+    "file_path": "smart-customer-service/backend/app/models/__init__.py",
+    "last_modified": 1769063193.2816067,
+    "file_size": 321,
+    "last_checked": 1769063195.2229571
+  },
+  "smart-customer-service/backend/app/models/user.py": {
+    "file_path": "smart-customer-service/backend/app/models/user.py",
+    "last_modified": 1769063199.767922,
+    "file_size": 977,
+    "last_checked": 1769063201.2220218
+  },
+  "smart-customer-service/backend/app/models/conversation.py": {
+    "file_path": "smart-customer-service/backend/app/models/conversation.py",
+    "last_modified": 1769063208.6334953,
+    "file_size": 2193,
+    "last_checked": 1769063210.241837
+  },
+  "smart-customer-service/backend/app/models/document.py": {
+    "file_path": "smart-customer-service/backend/app/models/document.py",
+    "last_modified": 1769063236.6305885,
+    "file_size": 2873,
+    "last_checked": 1769063237.2685068
+  },
+  "smart-customer-service/backend/app/models/knowledge.py": {
+    "file_path": "smart-customer-service/backend/app/models/knowledge.py",
+    "last_modified": 1769063272.685071,
+    "file_size": 3432,
+    "last_checked": 1769063273.313802
+  },
+  "smart-customer-service/backend/app/db/database.py": {
+    "file_path": "smart-customer-service/backend/app/db/database.py",
+    "last_modified": 1769063287.5986722,
+    "file_size": 3874,
+    "last_checked": 1769063288.321416
+  },
+  "smart-customer-service/docker/init-scripts/init-db.sql": {
+    "file_path": "smart-customer-service/docker/init-scripts/init-db.sql",
+    "last_modified": 1769063309.900194,
+    "file_size": 2934,
+    "last_checked": 1769063312.3639832
+  },
+  "smart-customer-service/backend/app/services/rag/embedding_service.py": {
+    "file_path": "smart-customer-service/backend/app/services/rag/embedding_service.py",
+    "last_modified": 1769063325.0672078,
+    "file_size": 3608,
+    "last_checked": 1769063327.372421
+  },
+  "smart-customer-service/backend/app/services/rag/vector_store.py": {
+    "file_path": "smart-customer-service/backend/app/services/rag/vector_store.py",
+    "last_modified": 1769063381.6728299,
+    "file_size": 6946,
+    "last_checked": 1769063384.459323
+  },
+  "smart-customer-service/backend/app/services/rag/document_processor.py": {
+    "file_path": "smart-customer-service/backend/app/services/rag/document_processor.py",
+    "last_modified": 1769063434.02456,
+    "file_size": 8653,
+    "last_checked": 1769063435.5100238
+  },
+  "smart-customer-service/backend/app/services/rag/rag_service.py": {
+    "file_path": "smart-customer-service/backend/app/services/rag/rag_service.py",
+    "last_modified": 1769063473.994727,
+    "file_size": 12224,
+    "last_checked": 1769063474.519624
+  },
+  "smart-customer-service/backend/app/services/graphrag/graph_service.py": {
+    "file_path": "smart-customer-service/backend/app/services/graphrag/graph_service.py",
+    "last_modified": 1769063538.8915672,
+    "file_size": 19402,
+    "last_checked": 1769063540.575362
+  },
+  "smart-customer-service/backend/app/services/graphrag/graphrag_service.py": {
+    "file_path": "smart-customer-service/backend/app/services/graphrag/graphrag_service.py",
+    "last_modified": 1769063585.391114,
+    "file_size": 13839,
+    "last_checked": 1769063585.642525
+  },
+  "smart-customer-service/backend/app/services/llm/llm_service.py": {
+    "file_path": "smart-customer-service/backend/app/services/llm/llm_service.py",
+    "last_modified": 1769063693.164281,
+    "file_size": 12157,
+    "last_checked": 1769063693.761079
+  },
+  "smart-customer-service/backend/app/api/deps.py": {
+    "file_path": "smart-customer-service/backend/app/api/deps.py",
+    "last_modified": 1769063987.562105,
+    "file_size": 4251,
+    "last_checked": 1769063988.049948
+  },
+  "smart-customer-service/backend/app/api/auth.py": {
+    "file_path": "smart-customer-service/backend/app/api/auth.py",
+    "last_modified": 1769063759.7558334,
+    "file_size": 6896,
+    "last_checked": 1769063759.82752
+  },
+  "smart-customer-service/backend/app/api/documents.py": {
+    "file_path": "smart-customer-service/backend/app/api/documents.py",
+    "last_modified": 1769063810.4560585,
+    "file_size": 15876,
+    "last_checked": 1769063810.8836942
+  },
+  "smart-customer-service/backend/app/api/chat.py": {
+    "file_path": "smart-customer-service/backend/app/api/chat.py",
+    "last_modified": 1769063869.741108,
+    "file_size": 18375,
+    "last_checked": 1769063870.941323
+  },
+  "smart-customer-service/backend/app/services/websocket/websocket_service.py": {
+    "file_path": "smart-customer-service/backend/app/services/websocket/websocket_service.py",
+    "last_modified": 1769063900.5321946,
+    "file_size": 10032,
+    "last_checked": 1769063900.9669812
+  },
+  "smart-customer-service/backend/app/api/websocket.py": {
+    "file_path": "smart-customer-service/backend/app/api/websocket.py",
+    "last_modified": 1769063957.9130003,
+    "file_size": 1743,
+    "last_checked": 1769063958.019737
+  },
+  "smart-customer-service/backend/app/main.py": {
+    "file_path": "smart-customer-service/backend/app/main.py",
+    "last_modified": 1769064017.9123762,
+    "file_size": 4952,
+    "last_checked": 1769064018.11071
+  },
+  "smart-customer-service/backend/app/middleware/error_handler.py": {
+    "file_path": "smart-customer-service/backend/app/middleware/error_handler.py",
+    "last_modified": 1769064037.166316,
+    "file_size": 5111,
+    "last_checked": 1769064039.114254
+  },
+  "smart-customer-service/frontend/package.json": {
+    "file_path": "smart-customer-service/frontend/package.json",
+    "last_modified": 1769064632.599701,
+    "file_size": 1246,
+    "last_checked": 1769064633.851372
+  },
+  "smart-customer-service/frontend/next.config.js": {
+    "file_path": "smart-customer-service/frontend/next.config.js",
+    "last_modified": 1769064646.3548934,
+    "file_size": 819,
+    "last_checked": 1769064648.864343
+  },
+  "smart-customer-service/frontend/tailwind.config.ts": {
+    "file_path": "smart-customer-service/frontend/tailwind.config.ts",
+    "last_modified": 1769064080.9821994,
+    "file_size": 2175,
+    "last_checked": 1769064081.1771
+  },
+  "smart-customer-service/frontend/src/app/globals.css": {
+    "file_path": "smart-customer-service/frontend/src/app/globals.css",
+    "last_modified": 1769064691.0327668,
+    "file_size": 3181,
+    "last_checked": 1769064693.930801
+  },
+  "smart-customer-service/frontend/src/app/page.tsx": {
+    "file_path": "smart-customer-service/frontend/src/app/page.tsx",
+    "last_modified": 1769064156.3632734,
+    "file_size": 14558,
+    "last_checked": 1769064159.2434719
+  },
+  "smart-customer-service/docker-compose.yml": {
+    "file_path": "smart-customer-service/docker-compose.yml",
+    "last_modified": 1769064187.3624203,
+    "file_size": 3904,
+    "last_checked": 1769064189.2763321
+  },
+  "smart-customer-service/frontend/src/app/login/page.tsx": {
+    "file_path": "smart-customer-service/frontend/src/app/login/page.tsx",
+    "last_modified": 1769064240.1831007,
+    "file_size": 9612,
+    "last_checked": 1769064240.303781
+  },
+  "smart-customer-service/README.md": {
+    "file_path": "smart-customer-service/README.md",
+    "last_modified": 1769064286.0856867,
+    "file_size": 9112,
+    "last_checked": 1769064288.3467991
+  },
+  "smart-customer-service/backend/tests/__init__.py": {
+    "file_path": "smart-customer-service/backend/tests/__init__.py",
+    "last_modified": 1769064348.755193,
+    "file_size": 15,
+    "last_checked": 1769064351.4235141
+  },
+  "smart-customer-service/backend/tests/conftest.py": {
+    "file_path": "smart-customer-service/backend/tests/conftest.py",
+    "last_modified": 1769064377.2301798,
+    "file_size": 3448,
+    "last_checked": 1769064378.4705331
+  },
+  "smart-customer-service/backend/tests/test_auth.py": {
+    "file_path": "smart-customer-service/backend/tests/test_auth.py",
+    "last_modified": 1769064382.8355463,
+    "file_size": 2732,
+    "last_checked": 1769064384.4693
+  },
+  "smart-customer-service/backend/tests/test_chat.py": {
+    "file_path": "smart-customer-service/backend/tests/test_chat.py",
+    "last_modified": 1769064396.3987496,
+    "file_size": 5672,
+    "last_checked": 1769064396.475258
+  },
+  "smart-customer-service/backend/tests/test_documents.py": {
+    "file_path": "smart-customer-service/backend/tests/test_documents.py",
+    "last_modified": 1769064448.696412,
+    "file_size": 6276,
+    "last_checked": 1769064450.550425
+  },
+  "smart-customer-service/backend/pytest.ini": {
+    "file_path": "smart-customer-service/backend/pytest.ini",
+    "last_modified": 1769064459.7662177,
+    "file_size": 1049,
+    "last_checked": 1769064462.5786781
+  },
+  "smart-customer-service/frontend/jest.config.js": {
+    "file_path": "smart-customer-service/frontend/jest.config.js",
+    "last_modified": 1769064476.709582,
+    "file_size": 1173,
+    "last_checked": 1769064477.603329
+  },
+  "smart-customer-service/frontend/jest.setup.js": {
+    "file_path": "smart-customer-service/frontend/jest.setup.js",
+    "last_modified": 1769064491.4048257,
+    "file_size": 1346,
+    "last_checked": 1769064492.6147451
+  },
+  "smart-customer-service/frontend/src/__tests__/page.test.tsx": {
+    "file_path": "smart-customer-service/frontend/src/__tests__/page.test.tsx",
+    "last_modified": 1769064536.9993134,
+    "file_size": 3362,
+    "last_checked": 1769064537.6982021
+  },
+  "smart-customer-service/frontend/src/__tests__/login.test.tsx": {
+    "file_path": "smart-customer-service/frontend/src/__tests__/login.test.tsx",
+    "last_modified": 1769064548.5537305,
+    "file_size": 5055,
+    "last_checked": 1769064549.711547
+  },
+  "smart-customer-service/frontend/tsconfig.json": {
+    "file_path": "smart-customer-service/frontend/tsconfig.json",
+    "last_modified": 1769064637.3704135,
+    "file_size": 602,
+    "last_checked": 1769064639.857256
+  },
+  "smart-customer-service/frontend/postcss.config.js": {
+    "file_path": "smart-customer-service/frontend/postcss.config.js",
+    "last_modified": 1769064673.0576475,
+    "file_size": 82,
+    "last_checked": 1769064675.903862
+  },
+  "smart-customer-service/frontend/src/app/layout.tsx": {
+    "file_path": "smart-customer-service/frontend/src/app/layout.tsx",
+    "last_modified": 1769064706.883266,
+    "file_size": 598,
+    "last_checked": 1769064708.935443
+  },
+  "smart-customer-service/deploy.sh": {
+    "file_path": "smart-customer-service/deploy.sh",
+    "last_modified": 1769064748.4608188,
+    "file_size": 1725,
+    "last_checked": 1769064750.9765172
+  },
+  "smart-customer-service/DEVELOPMENT.md": {
+    "file_path": "smart-customer-service/DEVELOPMENT.md",
+    "last_modified": 1769065068.7319894,
+    "file_size": 4923,
+    "last_checked": 1769065069.376107
+  },
+  "smart-customer-service/PROJECT_VERIFICATION.md": {
+    "file_path": "smart-customer-service/PROJECT_VERIFICATION.md",
+    "last_modified": 1769065133.555808,
+    "file_size": 6923,
+    "last_checked": 1769065135.42962
+  },
+  "smart-customer-service/run_tests.sh": {
+    "file_path": "smart-customer-service/run_tests.sh",
+    "last_modified": 1769065144.779949,
+    "file_size": 5098,
+    "last_checked": 1769065147.443681
+  },
+  "smart-customer-service/PROJECT_SUMMARY.md": {
+    "file_path": "smart-customer-service/PROJECT_SUMMARY.md",
+    "last_modified": 1769065202.6384144,
+    "file_size": 9265,
+    "last_checked": 1769065204.4707851
+  },
+  "smart-customer-service/FINAL_ACCEPTANCE_REPORT.md": {
+    "file_path": "smart-customer-service/FINAL_ACCEPTANCE_REPORT.md",
+    "last_modified": 1769065352.8179739,
+    "file_size": 13320,
+    "last_checked": 1769065354.612597
+  }
+}

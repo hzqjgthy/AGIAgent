@@ -1,0 +1,272 @@
+{
+  "plan.md": {
+    "file_path": "plan.md",
+    "last_modified": 1769403851.0148442,
+    "file_size": 2803,
+    "last_checked": 1769403852.657076
+  },
+  "backend/requirements.txt": {
+    "file_path": "backend/requirements.txt",
+    "last_modified": 1769403870.0794122,
+    "file_size": 649,
+    "last_checked": 1769403870.676511
+  },
+  "backend/config.py": {
+    "file_path": "backend/config.py",
+    "last_modified": 1769403874.8560786,
+    "file_size": 1258,
+    "last_checked": 1769403876.6884859
+  },
+  "backend/main.py": {
+    "file_path": "backend/main.py",
+    "last_modified": 1769403889.3004177,
+    "file_size": 2149,
+    "last_checked": 1769403891.70479
+  },
+  "backend/database/__init__.py": {
+    "file_path": "backend/database/__init__.py",
+    "last_modified": 1769403896.5707304,
+    "file_size": 740,
+    "last_checked": 1769403897.7138
+  },
+  "backend/models/document.py": {
+    "file_path": "backend/models/document.py",
+    "last_modified": 1769403901.0699887,
+    "file_size": 1151,
+    "last_checked": 1769403903.723609
+  },
+  "backend/models/conversation.py": {
+    "file_path": "backend/models/conversation.py",
+    "last_modified": 1769403905.271891,
+    "file_size": 998,
+    "last_checked": 1769403906.7307541
+  },
+  "backend/models/message.py": {
+    "file_path": "backend/models/message.py",
+    "last_modified": 1769403908.8001473,
+    "file_size": 1118,
+    "last_checked": 1769403909.738559
+  },
+  "backend/models/__init__.py": {
+    "file_path": "backend/models/__init__.py",
+    "last_modified": 1769403912.7965696,
+    "file_size": 177,
+    "last_checked": 1769403915.7371159
+  },
+  "backend/core/rag/retriever.py": {
+    "file_path": "backend/core/rag/retriever.py",
+    "last_modified": 1769403923.300588,
+    "file_size": 5100,
+    "last_checked": 1769403924.736681
+  },
+  "backend/core/graphrag/neo4j_manager.py": {
+    "file_path": "backend/core/graphrag/neo4j_manager.py",
+    "last_modified": 1769403975.8989217,
+    "file_size": 5748,
+    "last_checked": 1769403978.796607
+  },
+  "backend/core/graphrag/entity_extractor.py": {
+    "file_path": "backend/core/graphrag/entity_extractor.py",
+    "last_modified": 1769403990.2025418,
+    "file_size": 5269,
+    "last_checked": 1769403990.804667
+  },
+  "backend/core/llm/llm_manager.py": {
+    "file_path": "backend/core/llm/llm_manager.py",
+    "last_modified": 1769403998.8648438,
+    "file_size": 5618,
+    "last_checked": 1769403999.82443
+  },
+  "backend/core/document_processor.py": {
+    "file_path": "backend/core/document_processor.py",
+    "last_modified": 1769404017.9415383,
+    "file_size": 6419,
+    "last_checked": 1769404020.836501
+  },
+  "backend/api/health.py": {
+    "file_path": "backend/api/health.py",
+    "last_modified": 1769404027.4204915,
+    "file_size": 844,
+    "last_checked": 1769404029.842765
+  },
+  "backend/api/documents.py": {
+    "file_path": "backend/api/documents.py",
+    "last_modified": 1769404040.7091324,
+    "file_size": 6002,
+    "last_checked": 1769404041.858565
+  },
+  "backend/api/chat.py": {
+    "file_path": "backend/api/chat.py",
+    "last_modified": 1769404053.848842,
+    "file_size": 7096,
+    "last_checked": 1769404053.911346
+  },
+  "backend/api/knowledge_graph.py": {
+    "file_path": "backend/api/knowledge_graph.py",
+    "last_modified": 1769404067.4933715,
+    "file_size": 5455,
+    "last_checked": 1769404068.924143
+  },
+  "frontend/package.json": {
+    "file_path": "frontend/package.json",
+    "last_modified": 1769404094.819905,
+    "file_size": 500,
+    "last_checked": 1769404095.9297988
+  },
+  "frontend/vite.config.js": {
+    "file_path": "frontend/vite.config.js",
+    "last_modified": 1769404097.8539476,
+    "file_size": 276,
+    "last_checked": 1769404098.9368708
+  },
+  "frontend/index.html": {
+    "file_path": "frontend/index.html",
+    "last_modified": 1769404105.809808,
+    "file_size": 370,
+    "last_checked": 1769404107.962147
+  },
+  "frontend/src/main.jsx": {
+    "file_path": "frontend/src/main.jsx",
+    "last_modified": 1769404111.690872,
+    "file_size": 322,
+    "last_checked": 1769404113.950347
+  },
+  "frontend/src/App.jsx": {
+    "file_path": "frontend/src/App.jsx",
+    "last_modified": 1769404115.6386087,
+    "file_size": 623,
+    "last_checked": 1769404116.951287
+  },
+  "frontend/src/index.css": {
+    "file_path": "frontend/src/index.css",
+    "last_modified": 1769404123.225115,
+    "file_size": 1210,
+    "last_checked": 1769404125.981923
+  },
+  "frontend/src/components/Layout.jsx": {
+    "file_path": "frontend/src/components/Layout.jsx",
+    "last_modified": 1769404129.8549795,
+    "file_size": 1115,
+    "last_checked": 1769404131.989171
+  },
+  "frontend/src/components/Layout.css": {
+    "file_path": "frontend/src/components/Layout.css",
+    "last_modified": 1769404136.9082167,
+    "file_size": 1257,
+    "last_checked": 1769404137.982653
+  },
+  "frontend/src/pages/ChatPage.jsx": {
+    "file_path": "frontend/src/pages/ChatPage.jsx",
+    "last_modified": 1769404169.1540394,
+    "file_size": 4375,
+    "last_checked": 1769404171.003658
+  },
+  "frontend/src/pages/ChatPage.css": {
+    "file_path": "frontend/src/pages/ChatPage.css",
+    "last_modified": 1769404179.9900613,
+    "file_size": 3150,
+    "last_checked": 1769404180.06193
+  },
+  "frontend/src/pages/DocumentsPage.jsx": {
+    "file_path": "frontend/src/pages/DocumentsPage.jsx",
+    "last_modified": 1769404194.0598962,
+    "file_size": 4578,
+    "last_checked": 1769404195.043554
+  },
+  "frontend/src/pages/DocumentsPage.css": {
+    "file_path": "frontend/src/pages/DocumentsPage.css",
+    "last_modified": 1769404206.3085904,
+    "file_size": 3010,
+    "last_checked": 1769404207.0445719
+  },
+  "frontend/src/services/api.js": {
+    "file_path": "frontend/src/services/api.js",
+    "last_modified": 1769404236.6316597,
+    "file_size": 2577,
+    "last_checked": 1769404237.084907
+  },
+  "frontend/src/pages/KnowledgeGraphPage.jsx": {
+    "file_path": "frontend/src/pages/KnowledgeGraphPage.jsx",
+    "last_modified": 1769404254.5540774,
+    "file_size": 7146,
+    "last_checked": 1769404255.0981429
+  },
+  "frontend/src/pages/KnowledgeGraphPage.css": {
+    "file_path": "frontend/src/pages/KnowledgeGraphPage.css",
+    "last_modified": 1769404271.2800756,
+    "file_size": 3726,
+    "last_checked": 1769404273.117606
+  },
+  "docker/docker-compose.yml": {
+    "file_path": "docker/docker-compose.yml",
+    "last_modified": 1769404286.408541,
+    "file_size": 2021,
+    "last_checked": 1769404288.1342862
+  },
+  "backend/tests/test_api.py": {
+    "file_path": "backend/tests/test_api.py",
+    "last_modified": 1769404311.1096015,
+    "file_size": 758,
+    "last_checked": 1769404312.1647518
+  },
+  "README.md": {
+    "file_path": "README.md",
+    "last_modified": 1769404343.9778435,
+    "file_size": 6160,
+    "last_checked": 1769404345.1957529
+  },
+  "backend/core/__init__.py": {
+    "file_path": "backend/core/__init__.py",
+    "last_modified": 1769404360.398731,
+    "file_size": 15,
+    "last_checked": 1769404363.227205
+  },
+  "backend/api/__init__.py": {
+    "file_path": "backend/api/__init__.py",
+    "last_modified": 1769404365.1095595,
+    "file_size": 13,
+    "last_checked": 1769404366.236256
+  },
+  "backend/core/rag/__init__.py": {
+    "file_path": "backend/core/rag/__init__.py",
+    "last_modified": 1769404370.40612,
+    "file_size": 14,
+    "last_checked": 1769404372.235779
+  },
+  "backend/core/graphrag/__init__.py": {
+    "file_path": "backend/core/graphrag/__init__.py",
+    "last_modified": 1769404377.7827733,
+    "file_size": 19,
+    "last_checked": 1769404378.2416372
+  },
+  "backend/core/llm/__init__.py": {
+    "file_path": "backend/core/llm/__init__.py",
+    "last_modified": 1769404382.4136188,
+    "file_size": 14,
+    "last_checked": 1769404384.2426538
+  },
+  "start.sh": {
+    "file_path": "start.sh",
+    "last_modified": 1769404391.9550178,
+    "file_size": 949,
+    "last_checked": 1769404393.253063
+  },
+  "docs/PROJECT_COMPLETION_REPORT.md": {
+    "file_path": "docs/PROJECT_COMPLETION_REPORT.md",
+    "last_modified": 1769404436.7893043,
+    "file_size": 6872,
+    "last_checked": 1769404438.347622
+  },
+  "docs/TESTING_GUIDE.md": {
+    "file_path": "docs/TESTING_GUIDE.md",
+    "last_modified": 1769404472.164237,
+    "file_size": 8384,
+    "last_checked": 1769404474.386857
+  },
+  "docs/FINAL_SUMMARY.md": {
+    "file_path": "docs/FINAL_SUMMARY.md",
+    "last_modified": 1769404511.923968,
+    "file_size": 9388,
+    "last_checked": 1769404513.438208
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "total_files": 20,
+  "total_segments": 310,
+  "tfidf_features": 4156,
+  "last_update": "2026-01-26T14:10:20.942442",
+  "file_types": {
+    ".md": 4,
+    ".txt": 1,
+    ".py": 10,
+    ".html": 2,
+    ".yml": 1,
+    ".sh": 1,
+    ".bat": 1
+  },
+  "files_by_size": {
+    "small": 16,
+    "medium": 4,
+    "large": 0
+  }
+}

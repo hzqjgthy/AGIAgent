@@ -1,0 +1,70 @@
+{% extends 'base.html' %}
+
+{% block title %}关于我们 - 我的网站{% endblock %}
+
+{% block content %}
+<div class='content-box'>
+    <div style='text-align: center; margin-bottom: 40px;'>
+        <h1 style='font-size: 2.5rem; color: #667eea; margin-bottom: 10px;'>关于我们</h1>
+        <p style='color: #666; font-size: 1.1rem;'>了解我们的故事和使命</p>
+    </div>
+    
+    <section style='margin-bottom: 50px;'>
+        <h2 style='color: #333; margin-bottom: 20px; border-bottom: 2px solid #667eea; padding-bottom: 10px;'>
+            📖 我们的故事
+        </h2>
+        <p style='color: #555; line-height: 1.8; margin-bottom: 15px;'>
+            我们成立于2026年，致力于为用户提供优质的网络服务和解决方案。
+            从一个简单的想法开始，我们不断成长和进步，始终坚持以用户为中心的理念。
+        </p>
+        <p style='color: #555; line-height: 1.8;'>
+            我们的团队由充满激情的开发者、设计师和问题解决者组成，
+            每个人都为实现共同的目标而努力：创造更好的网络体验。
+        </p>
+    </section>
+    
+    <section style='margin-bottom: 50px;'>
+        <h2 style='color: #333; margin-bottom: 20px; border-bottom: 2px solid #764ba2; padding-bottom: 10px;'>
+            🎯 我们的使命
+        </h2>
+        <ul style='list-style: none; padding: 0;'>
+            <li style='background: #f8f9fa; padding: 15px; margin-bottom: 10px; border-radius: 5px; border-left: 4px solid #764ba2;'>
+                <strong>提供优质服务</strong> - 始终将用户体验放在首位
+            </li>
+            <li style='background: #f8f9fa; padding: 15px; margin-bottom: 10px; border-radius: 5px; border-left: 4px solid #764ba2;'>
+                <strong>持续创新</strong> - 不断探索新技术和解决方案
+            </li>
+            <li style='background: #f8f9fa; padding: 15px; margin-bottom: 10px; border-radius: 5px; border-left: 4px solid #764ba2;'>
+                <strong>开放透明</strong> - 与用户保持沟通，倾听反馈
+            </li>
+            <li style='background: #f8f9fa; padding: 15px; margin-bottom: 10px; border-radius: 5px; border-left: 4px solid #764ba2;'>
+                <strong>追求卓越</strong> - 在每个细节上都力求完美
+            </li>
+        </ul>
+    </section>
+    
+    <section>
+        <h2 style='color: #333; margin-bottom: 20px; border-bottom: 2px solid #f093fb; padding-bottom: 10px;'>
+            💼 我们的技术栈
+        </h2>
+        <div style='display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;'>
+            <div style='background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px; text-align: center;'>
+                <div style='font-size: 2rem; margin-bottom: 10px;'>🐍</div>
+                <strong>Python</strong>
+            </div>
+            <div style='background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px; text-align: center;'>
+                <div style='font-size: 2rem; margin-bottom: 10px;'>🌶️</div>
+                <strong>Flask</strong>
+            </div>
+            <div style='background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px; text-align: center;'>
+                <div style='font-size: 2rem; margin-bottom: 10px;'>🎨</div>
+                <strong>HTML/CSS</strong>
+            </div>
+            <div style='background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 20px; border-radius: 8px; text-align: center;'>
+                <div style='font-size: 2rem; margin-bottom: 10px;'>⚡</div>
+                <strong>JavaScript</strong>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}

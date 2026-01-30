@@ -1,0 +1,22 @@
+{
+  "total_files": 57,
+  "total_segments": 181,
+  "tfidf_features": 7753,
+  "last_update": "2026-01-22T23:44:50.063465",
+  "file_types": {
+    ".md": 3,
+    ".txt": 1,
+    ".py": 22,
+    ".json": 1,
+    ".html": 1,
+    ".js": 17,
+    ".css": 8,
+    ".yml": 1,
+    ".sh": 3
+  },
+  "files_by_size": {
+    "small": 53,
+    "medium": 4,
+    "large": 0
+  }
+}

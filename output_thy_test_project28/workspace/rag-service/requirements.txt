@@ -1,0 +1,36 @@
+# RAG服务依赖
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# 向量数据库
+chromadb==0.4.22
+
+# 文本处理
+langchain==0.1.5
+langchain-openai==0.0.5
+sentence-transformers==2.3.1
+openai==1.10.0
+
+# 文档处理
+pypdf==3.17.4
+python-docx==1.1.0
+beautifulsoup4==4.12.3
+markdown==3.5.1
+
+# 数据库
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+redis==5.0.1
+
+# 工具
+python-dotenv==1.0.0
+aiofiles==23.2.1
+httpx==0.26.0
+numpy==1.26.3
+tiktoken==0.5.2
+
+# 测试
+pytest==7.4.4
+pytest-asyncio==0.23.3

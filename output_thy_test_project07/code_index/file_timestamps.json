@@ -1,0 +1,62 @@
+{
+  "plan.md": {
+    "file_path": "plan.md",
+    "last_modified": 1769092269.5486004,
+    "file_size": 3103,
+    "last_checked": 1769092271.549273
+  },
+  "tsinghua_job_scraper.py": {
+    "file_path": "tsinghua_job_scraper.py",
+    "last_modified": 1769070431.1690307,
+    "file_size": 12900,
+    "last_checked": 1769070433.076382
+  },
+  "tsinghua_jobs.json": {
+    "file_path": "tsinghua_jobs.json",
+    "last_modified": 1769070466.6355708,
+    "file_size": 24220,
+    "last_checked": 1769070469.1128662
+  },
+  "advanced_tsinghua_scraper.py": {
+    "file_path": "advanced_tsinghua_scraper.py",
+    "last_modified": 1769070593.3619518,
+    "file_size": 15899,
+    "last_checked": 1769070595.225832
+  },
+  "tsinghua_recruitment_jobs.json": {
+    "file_path": "tsinghua_recruitment_jobs.json",
+    "last_modified": 1769070605.0171697,
+    "file_size": 2819,
+    "last_checked": 1769070607.235401
+  },
+  "playwright_scraper.py": {
+    "file_path": "playwright_scraper.py",
+    "last_modified": 1769070667.102871,
+    "file_size": 15978,
+    "last_checked": 1769070667.296468
+  },
+  "tsinghua_jobs_final.json": {
+    "file_path": "tsinghua_jobs_final.json",
+    "last_modified": 1769070814.2432926,
+    "file_size": 586,
+    "last_checked": 1769070814.447685
+  },
+  "README.md": {
+    "file_path": "README.md",
+    "last_modified": 1769070918.662239,
+    "file_size": 3265,
+    "last_checked": 1769070919.758358
+  },
+  "requirements.txt": {
+    "file_path": "requirements.txt",
+    "last_modified": 1769070934.621545,
+    "file_size": 271,
+    "last_checked": 1769070934.7794318
+  },
+  "技术报告.md": {
+    "file_path": "技术报告.md",
+    "last_modified": 1769071075.511943,
+    "file_size": 8354,
+    "last_checked": 1769071075.931425
+  }
+}

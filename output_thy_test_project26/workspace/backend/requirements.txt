@@ -1,0 +1,47 @@
+# FastAPI和服务器
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# LangChain和AI
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+openai==1.10.0
+tiktoken==0.5.2
+
+# 向量数据库
+chromadb==0.4.22
+sentence-transformers==2.3.1
+
+# 图数据库
+neo4j==5.15.0
+py2neo==2021.2.4
+
+# 数据库
+sqlalchemy==2.0.25
+alembic==1.13.1
+psycopg2-binary==2.9.9
+redis==5.0.1
+
+# 工具库
+pydantic==2.5.3
+pydantic-settings==2.1.0
+httpx==0.26.0
+aiofiles==23.2.1
+pypdf==3.17.4
+python-docx==1.1.0
+pandas==2.2.0
+
+# 测试
+pytest==7.4.4
+pytest-asyncio==0.23.3
+pytest-cov==4.1.0
+httpx==0.26.0
+
+# 其他
+pyyaml==6.0.1
+loguru==0.7.2

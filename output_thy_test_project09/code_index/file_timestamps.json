@@ -1,0 +1,224 @@
+{
+  "plan.md": {
+    "file_path": "plan.md",
+    "last_modified": 1769094096.0495527,
+    "file_size": 1515,
+    "last_checked": 1769094098.723918
+  },
+  "README.md": {
+    "file_path": "README.md",
+    "last_modified": 1769094135.754862,
+    "file_size": 6470,
+    "last_checked": 1769094137.763772
+  },
+  "docker-compose.yml": {
+    "file_path": "docker-compose.yml",
+    "last_modified": 1769094160.5640788,
+    "file_size": 4729,
+    "last_checked": 1769094161.788637
+  },
+  "backend/requirements.txt": {
+    "file_path": "backend/requirements.txt",
+    "last_modified": 1769094211.3484492,
+    "file_size": 1079,
+    "last_checked": 1769094212.833146
+  },
+  "backend/app/__init__.py": {
+    "file_path": "backend/app/__init__.py",
+    "last_modified": 1769094226.2551503,
+    "file_size": 32,
+    "last_checked": 1769094227.853549
+  },
+  "backend/app/core/config.py": {
+    "file_path": "backend/app/core/config.py",
+    "last_modified": 1769094238.82487,
+    "file_size": 3048,
+    "last_checked": 1769094239.863678
+  },
+  "backend/app/core/database.py": {
+    "file_path": "backend/app/core/database.py",
+    "last_modified": 1769094243.1880255,
+    "file_size": 749,
+    "last_checked": 1769094245.867955
+  },
+  "backend/app/core/neo4j_client.py": {
+    "file_path": "backend/app/core/neo4j_client.py",
+    "last_modified": 1769094256.9670367,
+    "file_size": 5882,
+    "last_checked": 1769094257.888206
+  },
+  "backend/app/models/user.py": {
+    "file_path": "backend/app/models/user.py",
+    "last_modified": 1769094262.9183745,
+    "file_size": 1224,
+    "last_checked": 1769094263.8942919
+  },
+  "backend/app/models/conversation.py": {
+    "file_path": "backend/app/models/conversation.py",
+    "last_modified": 1769094272.0634444,
+    "file_size": 2268,
+    "last_checked": 1769094272.8997812
+  },
+  "backend/app/models/document.py": {
+    "file_path": "backend/app/models/document.py",
+    "last_modified": 1769094290.9677327,
+    "file_size": 3944,
+    "last_checked": 1769094293.9143949
+  },
+  "backend/app/schemas/__init__.py": {
+    "file_path": "backend/app/schemas/__init__.py",
+    "last_modified": 1769094298.9280155,
+    "file_size": 21,
+    "last_checked": 1769094299.921371
+  },
+  "backend/app/schemas/user.py": {
+    "file_path": "backend/app/schemas/user.py",
+    "last_modified": 1769094311.1937163,
+    "file_size": 1733,
+    "last_checked": 1769094311.93654
+  },
+  "backend/app/schemas/conversation.py": {
+    "file_path": "backend/app/schemas/conversation.py",
+    "last_modified": 1769094320.4541383,
+    "file_size": 2653,
+    "last_checked": 1769094320.9514198
+  },
+  "backend/app/services/rag/__init__.py": {
+    "file_path": "backend/app/services/rag/__init__.py",
+    "last_modified": 1769094325.2434328,
+    "file_size": 14,
+    "last_checked": 1769094326.9736772
+  },
+  "backend/app/services/rag/vector_store.py": {
+    "file_path": "backend/app/services/rag/vector_store.py",
+    "last_modified": 1769094340.6203074,
+    "file_size": 8141,
+    "last_checked": 1769094341.977327
+  },
+  "backend/app/services/rag/document_processor.py": {
+    "file_path": "backend/app/services/rag/document_processor.py",
+    "last_modified": 1769094378.0692368,
+    "file_size": 5899,
+    "last_checked": 1769094381.062672
+  },
+  "backend/app/services/rag/rag_service.py": {
+    "file_path": "backend/app/services/rag/rag_service.py",
+    "last_modified": 1769094415.853121,
+    "file_size": 10452,
+    "last_checked": 1769094417.099176
+  },
+  "backend/app/services/graphrag/__init__.py": {
+    "file_path": "backend/app/services/graphrag/__init__.py",
+    "last_modified": 1769094422.777528,
+    "file_size": 19,
+    "last_checked": 1769094423.11741
+  },
+  "backend/app/services/graphrag/graph_builder.py": {
+    "file_path": "backend/app/services/graphrag/graph_builder.py",
+    "last_modified": 1769094454.5629616,
+    "file_size": 12626,
+    "last_checked": 1769094456.1420958
+  },
+  "backend/app/services/graphrag/graphrag_service.py": {
+    "file_path": "backend/app/services/graphrag/graphrag_service.py",
+    "last_modified": 1769094526.6462982,
+    "file_size": 13081,
+    "last_checked": 1769094528.207998
+  },
+  "backend/app/api/deps.py": {
+    "file_path": "backend/app/api/deps.py",
+    "last_modified": 1769094538.1184676,
+    "file_size": 2429,
+    "last_checked": 1769094540.215793
+  },
+  "backend/app/api/auth.py": {
+    "file_path": "backend/app/api/auth.py",
+    "last_modified": 1769094553.3301823,
+    "file_size": 3880,
+    "last_checked": 1769094555.2317061
+  },
+  "backend/app/api/chat.py": {
+    "file_path": "backend/app/api/chat.py",
+    "last_modified": 1769094570.636421,
+    "file_size": 8117,
+    "last_checked": 1769094573.250468
+  },
+  "backend/app/api/documents.py": {
+    "file_path": "backend/app/api/documents.py",
+    "last_modified": 1769094672.8719594,
+    "file_size": 11375,
+    "last_checked": 1769094675.384564
+  },
+  "backend/app/main.py": {
+    "file_path": "backend/app/main.py",
+    "last_modified": 1769094683.8634276,
+    "file_size": 2913,
+    "last_checked": 1769094684.4026492
+  },
+  "frontend/public/index.html": {
+    "file_path": "frontend/public/index.html",
+    "last_modified": 1769094687.8539817,
+    "file_size": 952,
+    "last_checked": 1769094690.408086
+  },
+  "frontend/src/index.tsx": {
+    "file_path": "frontend/src/index.tsx",
+    "last_modified": 1769094694.6179225,
+    "file_size": 699,
+    "last_checked": 1769094696.428752
+  },
+  "frontend/src/index.css": {
+    "file_path": "frontend/src/index.css",
+    "last_modified": 1769094712.184984,
+    "file_size": 5229,
+    "last_checked": 1769094714.4156249
+  },
+  "frontend/src/services/api.ts": {
+    "file_path": "frontend/src/services/api.ts",
+    "last_modified": 1769094725.2584796,
+    "file_size": 3663,
+    "last_checked": 1769094726.445354
+  },
+  "frontend/src/App.tsx": {
+    "file_path": "frontend/src/App.tsx",
+    "last_modified": 1769094743.033677,
+    "file_size": 4140,
+    "last_checked": 1769094744.4505768
+  },
+  "frontend/src/App.css": {
+    "file_path": "frontend/src/App.css",
+    "last_modified": 1769094762.571031,
+    "file_size": 4511,
+    "last_checked": 1769094765.4653099
+  },
+  "frontend/src/pages/LoginPage.tsx": {
+    "file_path": "frontend/src/pages/LoginPage.tsx",
+    "last_modified": 1769094775.7654078,
+    "file_size": 7959,
+    "last_checked": 1769094777.469911
+  },
+  "frontend/src/pages/ChatPage.tsx": {
+    "file_path": "frontend/src/pages/ChatPage.tsx",
+    "last_modified": 1769094799.8702383,
+    "file_size": 12527,
+    "last_checked": 1769094801.501409
+  },
+  "frontend/src/pages/DocumentsPage.tsx": {
+    "file_path": "frontend/src/pages/DocumentsPage.tsx",
+    "last_modified": 1769094823.3360524,
+    "file_size": 10272,
+    "last_checked": 1769094825.511141
+  },
+  "frontend/src/pages/DashboardPage.tsx": {
+    "file_path": "frontend/src/pages/DashboardPage.tsx",
+    "last_modified": 1769094837.6727452,
+    "file_size": 8844,
+    "last_checked": 1769094840.553598
+  },
+  "frontend/src/types/index.ts": {
+    "file_path": "frontend/src/types/index.ts",
+    "last_modified": 1769094845.353105,
+    "file_size": 2690,
+    "last_checked": 1769094846.552438
+  }
+}

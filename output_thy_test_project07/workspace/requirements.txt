@@ -1,0 +1,17 @@
+# 清华大学招聘网爬虫项目依赖包
+
+# HTTP请求和HTML解析
+requests==2.32.5
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# 数据处理
+pandas==2.2.0
+numpy==1.26.3
+
+# 浏览器自动化（可选）
+playwright==1.40.0
+
+# 其他工具
+python-dateutil==2.8.2
+six==1.16.0

@@ -1,0 +1,66 @@
+# 核心框架
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+
+# 数据库
+sqlalchemy==2.0.23
+alembic==1.13.0
+psycopg2-binary==2.9.9
+asyncpg==0.29.0
+
+# 向量数据库
+chromadb==0.4.18
+qdrant-client==1.7.0
+
+# 图数据库
+neo4j==5.14.0
+py2neo==2021.2.4
+
+# RAG框架
+langchain==0.1.0
+langchain-community==0.0.10
+langchain-openai==0.0.2
+llama-index==0.9.6
+llama-index-llms-openai==0.1.1
+llama-index-vector-stores-chroma==0.1.1
+
+# LLM相关
+openai==1.6.1
+anthropic==0.7.8
+tiktoken==0.5.2
+
+# 文档处理
+pypdf==3.17.4
+python-docx==1.1.0
+python-multipart==0.0.6
+beautifulsoup4==4.12.2
+markdown==3.5.1
+
+# 工具库
+python-dotenv==1.0.0
+httpx==0.25.2
+aiofiles==23.2.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dateutil==2.8.2
+
+# WebSocket
+websockets==12.0
+
+# 测试
+pytest==7.4.3
+pytest-asyncio==0.21.1
+httpx==0.25.2
+
+# 监控和日志
+loguru==0.7.2
+prometheus-client==0.19.0
+
+# 图像处理
+pillow==10.1.0
+
+# 其他
+redis==5.0.1
+celery==5.3.4

@@ -1,0 +1,140 @@
+{
+  "plan.md": {
+    "file_path": "plan.md",
+    "last_modified": 1769010321.4118671,
+    "file_size": 5654,
+    "last_checked": 1769010323.9114828
+  },
+  "backend/requirements.txt": {
+    "file_path": "backend/requirements.txt",
+    "last_modified": 1769010332.6856072,
+    "file_size": 797,
+    "last_checked": 1769010332.922389
+  },
+  "backend/app/core/config.py": {
+    "file_path": "backend/app/core/config.py",
+    "last_modified": 1769010339.0969522,
+    "file_size": 2229,
+    "last_checked": 1769010341.9501069
+  },
+  "backend/app/core/database.py": {
+    "file_path": "backend/app/core/database.py",
+    "last_modified": 1769010342.8690372,
+    "file_size": 861,
+    "last_checked": 1769010344.934839
+  },
+  "backend/app/models/user.py": {
+    "file_path": "backend/app/models/user.py",
+    "last_modified": 1769010347.4223459,
+    "file_size": 1213,
+    "last_checked": 1769010347.9433768
+  },
+  "backend/app/models/conversation.py": {
+    "file_path": "backend/app/models/conversation.py",
+    "last_modified": 1769010354.0641465,
+    "file_size": 2175,
+    "last_checked": 1769010356.9536
+  },
+  "backend/app/models/document.py": {
+    "file_path": "backend/app/models/document.py",
+    "last_modified": 1769010362.5522866,
+    "file_size": 3764,
+    "last_checked": 1769010362.951809
+  },
+  "backend/app/services/rag/embedding_service.py": {
+    "file_path": "backend/app/services/rag/embedding_service.py",
+    "last_modified": 1769010370.519812,
+    "file_size": 3459,
+    "last_checked": 1769010371.9659982
+  },
+  "backend/app/services/rag/vector_store.py": {
+    "file_path": "backend/app/services/rag/vector_store.py",
+    "last_modified": 1769010387.0144053,
+    "file_size": 6945,
+    "last_checked": 1769010389.989076
+  },
+  "backend/app/services/rag/document_processor.py": {
+    "file_path": "backend/app/services/rag/document_processor.py",
+    "last_modified": 1769010404.1955326,
+    "file_size": 6739,
+    "last_checked": 1769010404.997153
+  },
+  "backend/app/services/graphrag/graph_store.py": {
+    "file_path": "backend/app/services/graphrag/graph_store.py",
+    "last_modified": 1769010430.0874999,
+    "file_size": 8830,
+    "last_checked": 1769010432.024977
+  },
+  "backend/app/services/graphrag/entity_extractor.py": {
+    "file_path": "backend/app/services/graphrag/entity_extractor.py",
+    "last_modified": 1769010452.2967606,
+    "file_size": 8699,
+    "last_checked": 1769010453.052772
+  },
+  "backend/app/services/qa_service.py": {
+    "file_path": "backend/app/services/qa_service.py",
+    "last_modified": 1769010480.8879814,
+    "file_size": 11638,
+    "last_checked": 1769010483.0886521
+  },
+  "backend/app/services/auth/auth_service.py": {
+    "file_path": "backend/app/services/auth/auth_service.py",
+    "last_modified": 1769010495.415961,
+    "file_size": 5114,
+    "last_checked": 1769010498.094989
+  },
+  "backend/app/api/auth.py": {
+    "file_path": "backend/app/api/auth.py",
+    "last_modified": 1769010506.4013362,
+    "file_size": 3826,
+    "last_checked": 1769010507.106188
+  },
+  "backend/app/api/qa.py": {
+    "file_path": "backend/app/api/qa.py",
+    "last_modified": 1769010519.5749295,
+    "file_size": 7198,
+    "last_checked": 1769010522.1200588
+  },
+  "backend/main.py": {
+    "file_path": "backend/main.py",
+    "last_modified": 1769010528.4460855,
+    "file_size": 2673,
+    "last_checked": 1769010531.1282911
+  },
+  "frontend/package.json": {
+    "file_path": "frontend/package.json",
+    "last_modified": 1769010549.3547976,
+    "file_size": 876,
+    "last_checked": 1769010552.1490262
+  },
+  "frontend/vite.config.ts": {
+    "file_path": "frontend/vite.config.ts",
+    "last_modified": 1769010554.0593321,
+    "file_size": 332,
+    "last_checked": 1769010555.1538408
+  },
+  "frontend/src/services/api.ts": {
+    "file_path": "frontend/src/services/api.ts",
+    "last_modified": 1769010562.179536,
+    "file_size": 1929,
+    "last_checked": 1769010564.1621802
+  },
+  "frontend/src/store/index.ts": {
+    "file_path": "frontend/src/store/index.ts",
+    "last_modified": 1769010586.3582523,
+    "file_size": 1999,
+    "last_checked": 1769010588.192964
+  },
+  "frontend/src/pages/Login/Login.css": {
+    "file_path": "frontend/src/pages/Login/Login.css",
+    "last_modified": 1769010603.0530221,
+    "file_size": 709,
+    "last_checked": 1769010603.204559
+  },
+  "frontend/src/pages/Chat/Chat.css": {
+    "file_path": "frontend/src/pages/Chat/Chat.css",
+    "last_modified": 1769010630.1455696,
+    "file_size": 3047,
+    "last_checked": 1769010630.226349
+  }
+}

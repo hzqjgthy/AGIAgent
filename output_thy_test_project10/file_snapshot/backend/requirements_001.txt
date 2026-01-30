@@ -1,0 +1,43 @@
+# FastAPI核心依赖
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# 数据库相关
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# 认证相关
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.0
+
+# Pydantic相关
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# 向量数据库
+qdrant-client==1.7.0
+
+# 图数据库
+neo4j==5.14.0
+
+# OpenAI相关（可选）
+openai==1.10.0
+
+# 文档处理
+pypdf==4.0.1
+python-docx==1.1.0
+PyYAML==6.0.1
+
+# 工具库
+httpx==0.26.0
+aiofiles==23.2.1
+loguru==0.7.2
+
+# CORS
+python-cors==1.0.0
+
+# 日期时间
+python-dateutil==2.8.2
